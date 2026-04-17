@@ -1,0 +1,3592 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIT – Nitish Institute of Technology & Medical | India's Future-Ready Institute</title>
+    <meta name="description"
+        content="NIT – Nitish Institute of Technology & Medical, Karimpur, Punjab. A futuristic multidisciplinary institution combining advanced technology education with world-class medical sciences. Offering B.Tech, MBBS, B.Sc Nursing, and more.">
+    <meta name="keywords"
+        content="NIT, Nitish Institute of Technology, Medical College Punjab, B.Tech AI ML, MBBS Punjab, Engineering College India, Medical Sciences">
+    <meta name="author" content="NIT – Nitish Institute of Technology & Medical">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap"
+        rel="stylesheet">
+    <style>
+        /* ═══════════════════════════════════════════════
+           DESIGN SYSTEM – NIT BRAND
+           ═══════════════════════════════════════════════ */
+        :root {
+            --navy: #0a1628;
+            --navy-mid: #111d35;
+            --navy-light: #1a2a4a;
+            --ivory: #faf8f2;
+            --ivory-dim: #f0ece3;
+            --gold: #c9a84c;
+            --gold-light: #dfc06a;
+            --gold-dark: #a8872e;
+            --saffron: #e8732a;
+            --saffron-sub: rgba(232, 115, 42, 0.15);
+            --white: #ffffff;
+            --text-primary: #0a1628;
+            --text-secondary: #4a5568;
+            --text-light: rgba(255, 255, 255, 0.85);
+            --glass: rgba(10, 22, 40, 0.6);
+            --glass-light: rgba(255, 255, 255, 0.06);
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --radius-xl: 32px;
+            --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+            --shadow-md: 0 8px 32px rgba(0, 0, 0, 0.12);
+            --shadow-lg: 0 16px 64px rgba(0, 0, 0, 0.18);
+            --shadow-gold: 0 4px 24px rgba(201, 168, 76, 0.25);
+            --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --transition-fast: all 0.25s ease;
+        }
+
+        /* ═══════ RESET ═══════ */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--ivory);
+            color: var(--text-primary);
+            overflow-x: hidden;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Playfair Display', serif;
+            line-height: 1.2;
+            font-weight: 700;
+        }
+
+        /* ═══════ UTILITY ═══════ */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section-pad {
+            padding: 120px 0;
+        }
+
+        .text-gold {
+            color: var(--gold);
+        }
+
+        .text-saffron {
+            color: var(--saffron);
+        }
+
+        .text-navy {
+            color: var(--navy);
+        }
+
+        .text-ivory {
+            color: var(--ivory);
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 16px 36px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: var(--navy);
+            font-weight: 700;
+            font-size: 0.95rem;
+            border: none;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: var(--transition);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            font-family: 'Inter', sans-serif;
+            box-shadow: var(--shadow-gold);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 36px rgba(201, 168, 76, 0.4);
+        }
+
+        .btn-outline {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 32px;
+            background: transparent;
+            color: var(--ivory);
+            font-weight: 600;
+            font-size: 0.9rem;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 60px;
+            cursor: pointer;
+            transition: var(--transition);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--gold);
+            color: var(--gold);
+        }
+
+        .btn-outline-dark {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 32px;
+            background: transparent;
+            color: var(--navy);
+            font-weight: 600;
+            font-size: 0.9rem;
+            border: 2px solid rgba(10, 22, 40, 0.2);
+            border-radius: 60px;
+            cursor: pointer;
+            transition: var(--transition);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .btn-outline-dark:hover {
+            background: var(--navy);
+            color: var(--ivory);
+            border-color: var(--navy);
+        }
+
+        .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--gold);
+            margin-bottom: 16px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .section-label::before {
+            content: '';
+            width: 40px;
+            height: 2px;
+            background: var(--gold);
+        }
+
+        .section-title {
+            font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+            margin-bottom: 20px;
+            color: var(--navy);
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            max-width: 640px;
+            line-height: 1.8;
+        }
+
+        /* ═══════ PRELOADER ═══════ */
+        #preloader {
+            position: fixed;
+            inset: 0;
+            z-index: 10000;
+            background: var(--navy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 16px;
+            transition: opacity 0.6s ease, visibility 0.6s ease;
+        }
+
+        #preloader.done {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .preloader-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--gold);
+            animation: preloaderPulse 1.2s ease-in-out infinite;
+        }
+
+        .preloader-text {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-weight: 500;
+        }
+
+        .preloader-bar {
+            width: 200px;
+            height: 2px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        .preloader-bar::after {
+            content: '';
+            display: block;
+            width: 40%;
+            height: 100%;
+            background: var(--gold);
+            animation: preloaderSlide 1s ease-in-out infinite;
+        }
+
+        @keyframes preloaderSlide {
+            0% {
+                transform: translateX(-100%);
+            }
+
+            100% {
+                transform: translateX(350%);
+            }
+        }
+
+        @keyframes preloaderPulse {
+
+            0%,
+            100% {
+                opacity: 0.4;
+                transform: scale(0.95);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.05);
+            }
+        }
+
+        /* ═══════ NAVBAR ═══════ */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 20px 0;
+            transition: var(--transition);
+        }
+
+        .navbar.scrolled {
+            background: rgba(10, 22, 40, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 12px 0;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .nav-logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--gold), var(--saffron));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-weight: 800;
+            font-size: 1.3rem;
+            color: var(--navy);
+        }
+
+        .nav-logo-text h3 {
+            font-size: 1.15rem;
+            color: var(--white);
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .nav-logo-text span {
+            font-size: 0.65rem;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 36px;
+        }
+
+        .nav-links a {
+            color: rgba(255, 255, 255, 0.75);
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            transition: var(--transition-fast);
+            text-transform: uppercase;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: var(--transition-fast);
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            padding: 10px 24px !important;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark)) !important;
+            color: var(--navy) !important;
+            border-radius: 60px;
+            font-weight: 700 !important;
+        }
+
+        .nav-cta::after {
+            display: none !important;
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            background: none;
+            border: none;
+            padding: 8px;
+        }
+
+        .hamburger span {
+            width: 24px;
+            height: 2px;
+            background: var(--white);
+            transition: var(--transition-fast);
+        }
+
+        /* ═══════ MOBILE NAV ═══════ */
+        .mobile-menu {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(10, 22, 40, 0.98);
+            backdrop-filter: blur(20px);
+            z-index: 999;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 32px;
+        }
+
+        .mobile-menu.open {
+            display: flex;
+        }
+
+        .mobile-menu a {
+            font-size: 1.4rem;
+            color: var(--ivory);
+            font-family: 'Playfair Display', serif;
+            transition: var(--transition-fast);
+        }
+
+        .mobile-menu a:hover {
+            color: var(--gold);
+        }
+
+        .mobile-close {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            background: none;
+            border: none;
+            color: var(--ivory);
+            font-size: 2rem;
+            cursor: pointer;
+        }
+
+        /* ═══════ HERO ═══════ */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: var(--navy);
+            overflow: hidden;
+        }
+
+        .hero-bg-image {
+            position: absolute;
+            inset: 0;
+            background: url('https://images.unsplash.com/photo-1562774053-701939374585?w=1920&q=80') center/cover no-repeat;
+            opacity: 0.15;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse at 20% 50%, rgba(201, 168, 76, 0.12) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(232, 115, 42, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 80%, rgba(26, 42, 74, 0.5) 0%, transparent 50%),
+                linear-gradient(180deg, rgba(10, 22, 40, 0.7) 0%, rgba(13, 31, 60, 0.9) 100%);
+        }
+
+        .hero-grid {
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(201, 168, 76, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(201, 168, 76, 0.03) 1px, transparent 1px);
+            background-size: 60px 60px;
+            animation: gridShift 20s linear infinite;
+        }
+
+        @keyframes gridShift {
+            0% {
+                transform: translate(0, 0);
+            }
+
+            100% {
+                transform: translate(60px, 60px);
+            }
+        }
+
+        .hero-particles {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+        }
+
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: var(--gold);
+            border-radius: 50%;
+            opacity: 0;
+            animation: particleFade 4s ease-in-out infinite;
+        }
+
+        @keyframes particleFade {
+
+            0%,
+            100% {
+                opacity: 0;
+                transform: translateY(0) scale(0);
+            }
+
+            50% {
+                opacity: 0.6;
+                transform: translateY(-80px) scale(1);
+            }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding-top: 100px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 24px;
+            background: rgba(201, 168, 76, 0.1);
+            border: 1px solid rgba(201, 168, 76, 0.25);
+            border-radius: 60px;
+            margin-bottom: 32px;
+            font-size: 0.8rem;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+            animation: fadeUp 1s ease 0.3s both;
+        }
+
+        .hero-badge .dot {
+            width: 8px;
+            height: 8px;
+            background: var(--saffron);
+            border-radius: 50%;
+            animation: dotPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes dotPulse {
+
+            0%,
+            100% {
+                opacity: 0.5;
+            }
+
+            50% {
+                opacity: 1;
+            }
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 7vw, 5.5rem);
+            color: var(--ivory);
+            line-height: 1.08;
+            margin-bottom: 28px;
+            animation: fadeUp 1s ease 0.5s both;
+        }
+
+        .hero h1 .highlight {
+            background: linear-gradient(135deg, var(--gold), var(--saffron));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            color: var(--text-light);
+            max-width: 580px;
+            line-height: 1.9;
+            margin-bottom: 44px;
+            animation: fadeUp 1s ease 0.7s both;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            animation: fadeUp 1s ease 0.9s both;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Hero Stats Bar */
+        .hero-stats {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(10, 22, 40, 0.7);
+            backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(201, 168, 76, 0.15);
+            z-index: 3;
+        }
+
+        .hero-stats .container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+        }
+
+        .stat-item {
+            padding: 32px 24px;
+            text-align: center;
+            border-right: 1px solid rgba(255, 255, 255, 0.06);
+            transition: var(--transition);
+        }
+
+        .stat-item:last-child {
+            border-right: none;
+        }
+
+        .stat-item:hover {
+            background: rgba(201, 168, 76, 0.05);
+        }
+
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.4rem;
+            font-weight: 800;
+            color: var(--gold);
+            margin-bottom: 4px;
+        }
+
+        .stat-label {
+            font-size: 0.78rem;
+            color: rgba(255, 255, 255, 0.5);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 500;
+        }
+
+        /* ═══════ CAMPUS VISUAL STRIP ═══════ */
+        .campus-strip {
+            padding: 0;
+            background: var(--navy);
+            overflow: hidden;
+        }
+
+        .campus-strip-inner {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0;
+        }
+
+        .campus-strip-item {
+            position: relative;
+            height: 300px;
+            overflow: hidden;
+        }
+
+        .campus-strip-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+        }
+
+        .campus-strip-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .campus-strip-item .overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(10, 22, 40, 0.85), transparent);
+            display: flex;
+            align-items: flex-end;
+            padding: 28px;
+            transition: var(--transition);
+        }
+
+        .campus-strip-item:hover .overlay {
+            background: linear-gradient(to top, rgba(10, 22, 40, 0.95), rgba(10, 22, 40, 0.2));
+        }
+
+        .campus-strip-item .overlay span {
+            font-size: 0.85rem;
+            color: var(--ivory);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        /* ═══════ SCHOOLS SECTION ═══════ */
+        .schools {
+            background: var(--ivory);
+        }
+
+        .schools-header {
+            text-align: center;
+            margin-bottom: 72px;
+        }
+
+        .schools-header .section-subtitle {
+            margin: 0 auto;
+        }
+
+        .schools-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+
+        .school-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            cursor: pointer;
+        }
+
+        .school-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--gold), var(--saffron));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.5s ease;
+            z-index: 2;
+        }
+
+        .school-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .school-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .school-card-image {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .school-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .school-card:hover .school-card-image img {
+            transform: scale(1.06);
+        }
+
+        .school-card-body {
+            padding: 36px 32px;
+        }
+
+        .school-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            margin-top: -50px;
+            position: relative;
+            z-index: 1;
+            box-shadow: var(--shadow-md);
+        }
+
+        .school-icon.eng {
+            background: linear-gradient(135deg, #0a1628, #1a2a4a);
+            color: var(--gold);
+        }
+
+        .school-icon.med {
+            background: linear-gradient(135deg, #1a3a2a, #0d2818);
+            color: #4ade80;
+        }
+
+        .school-icon.sci {
+            background: linear-gradient(135deg, #2a1a3a, #1a0d28);
+            color: #a78bfa;
+        }
+
+        .school-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: var(--navy);
+            line-height: 1.3;
+        }
+
+        .school-card p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+
+        .school-programs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .school-programs .tag {
+            padding: 6px 14px;
+            font-size: 0.72rem;
+            background: var(--ivory-dim);
+            color: var(--text-secondary);
+            border-radius: 60px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* ═══════ PROGRAMS ═══════ */
+        .programs {
+            background: var(--navy);
+            color: var(--ivory);
+        }
+
+        .programs .section-title {
+            color: var(--ivory);
+        }
+
+        .programs .section-subtitle {
+            color: var(--text-light);
+        }
+
+        .programs-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+
+        .programs-header .section-subtitle {
+            margin: 0 auto;
+        }
+
+        .program-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 56px;
+            flex-wrap: wrap;
+        }
+
+        .program-tab {
+            padding: 12px 28px;
+            border-radius: 60px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: var(--transition-fast);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: transparent;
+            color: rgba(255, 255, 255, 0.6);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .program-tab.active,
+        .program-tab:hover {
+            background: var(--gold);
+            color: var(--navy);
+            border-color: var(--gold);
+        }
+
+        .programs-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .program-panel {
+            display: none;
+        }
+
+        .program-panel.active {
+            display: block;
+        }
+
+        .program-item {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            align-items: center;
+            gap: 24px;
+            padding: 28px 36px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: var(--radius-md);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .program-item:hover {
+            background: rgba(201, 168, 76, 0.06);
+            border-color: rgba(201, 168, 76, 0.2);
+            transform: translateX(8px);
+        }
+
+        .program-item h4 {
+            font-size: 1.15rem;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        .program-item .meta {
+            font-size: 0.82rem;
+            color: rgba(255, 255, 255, 0.4);
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .program-item .meta span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .program-item .arrow {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            font-size: 1.1rem;
+            transition: var(--transition-fast);
+        }
+
+        .program-item:hover .arrow {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        /* Program Detail Expand */
+        .program-detail {
+            display: none;
+            margin-top: 0;
+            padding: 0 36px 32px 36px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-top: none;
+            border-radius: 0 0 var(--radius-md) var(--radius-md);
+            animation: slideDown 0.4s ease;
+        }
+
+        .program-detail.open {
+            display: block;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                max-height: 0;
+            }
+
+            to {
+                opacity: 1;
+                max-height: 2000px;
+            }
+        }
+
+        .program-detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+        }
+
+        .detail-section {
+            margin-bottom: 20px;
+        }
+
+        .detail-section h5 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--gold);
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .detail-section ul {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .detail-section li {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.55);
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            line-height: 1.5;
+        }
+
+        .detail-section li::before {
+            content: '▸';
+            color: var(--gold);
+            font-size: 0.75rem;
+            margin-top: 2px;
+            flex-shrink: 0;
+        }
+
+        .fee-badge {
+            display: inline-flex;
+            padding: 12px 20px;
+            background: rgba(201, 168, 76, 0.1);
+            border: 1px solid rgba(201, 168, 76, 0.2);
+            border-radius: var(--radius-sm);
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--gold);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .fee-note {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.35);
+            margin-top: 8px;
+            font-style: italic;
+        }
+
+        .lab-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .lab-chip {
+            padding: 6px 14px;
+            font-size: 0.75rem;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 60px;
+            color: rgba(255, 255, 255, 0.6);
+            font-weight: 500;
+        }
+
+        /* MBBS Highlight */
+        .mbbs-highlight {
+            margin-top: 40px;
+            padding: 48px;
+            background: linear-gradient(135deg, rgba(201, 168, 76, 0.08), rgba(232, 115, 42, 0.06));
+            border: 1px solid rgba(201, 168, 76, 0.2);
+            border-radius: var(--radius-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mbbs-highlight::before {
+            content: '⚕️';
+            position: absolute;
+            top: -20px;
+            right: -10px;
+            font-size: 8rem;
+            opacity: 0.05;
+        }
+
+        .mbbs-highlight h3 {
+            font-size: 1.8rem;
+            margin-bottom: 12px;
+            color: var(--gold);
+        }
+
+        .mbbs-highlight p {
+            color: var(--text-light);
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .mbbs-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .mbbs-feature {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 18px;
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: var(--radius-sm);
+        }
+
+        .mbbs-feature .icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background: rgba(201, 168, 76, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .mbbs-feature span {
+            font-size: 0.88rem;
+            font-weight: 500;
+        }
+
+        .mbbs-note {
+            font-size: 0.78rem;
+            color: rgba(255, 255, 255, 0.4);
+            font-style: italic;
+            margin-top: 16px;
+            padding: 12px 18px;
+            background: rgba(232, 115, 42, 0.06);
+            border-left: 3px solid var(--saffron);
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* ═══════ PLACEMENTS ═══════ */
+        .placements {
+            background: var(--ivory);
+        }
+
+        .placements-header {
+            text-align: center;
+            margin-bottom: 72px;
+        }
+
+        .placements-header .section-subtitle {
+            margin: 0 auto;
+        }
+
+        .placement-metrics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            margin-bottom: 72px;
+        }
+
+        .metric-card {
+            text-align: center;
+            padding: 48px 32px;
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            transition: var(--transition);
+        }
+
+        .metric-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .metric-value {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--gold), var(--saffron));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 8px;
+        }
+
+        .metric-label {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 600;
+        }
+
+        .placement-extras {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            margin-bottom: 72px;
+        }
+
+        .placement-extra-card {
+            padding: 40px;
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+        }
+
+        .placement-extra-card h4 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 16px;
+            color: var(--navy);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .placement-extra-card ul {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .placement-extra-card li {
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            line-height: 1.6;
+        }
+
+        .placement-extra-card li::before {
+            content: '✦';
+            color: var(--gold);
+            font-size: 0.6rem;
+            flex-shrink: 0;
+        }
+
+        .recruiters-title {
+            text-align: center;
+            font-size: 0.82rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-secondary);
+            font-weight: 600;
+            margin-bottom: 36px;
+        }
+
+        .recruiters-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .recruiter-badge {
+            padding: 14px 28px;
+            background: var(--white);
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            border-radius: 60px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--navy);
+            transition: var(--transition-fast);
+        }
+
+        .recruiter-badge:hover {
+            border-color: var(--gold);
+            box-shadow: var(--shadow-gold);
+            transform: translateY(-2px);
+        }
+
+        /* ═══════ FACULTY ═══════ */
+        .faculty {
+            background: var(--navy-mid);
+            color: var(--ivory);
+        }
+
+        .faculty .section-title {
+            color: var(--ivory);
+        }
+
+        .faculty .section-subtitle {
+            color: var(--text-light);
+        }
+
+        .faculty-header {
+            text-align: center;
+            margin-bottom: 72px;
+        }
+
+        .faculty-header .section-subtitle {
+            margin: 0 auto;
+        }
+
+        .faculty-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 28px;
+        }
+
+        .faculty-card {
+            text-align: center;
+            padding: 36px 24px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: var(--radius-lg);
+            transition: var(--transition);
+        }
+
+        .faculty-card:hover {
+            background: rgba(201, 168, 76, 0.06);
+            border-color: rgba(201, 168, 76, 0.2);
+            transform: translateY(-6px);
+        }
+
+        .faculty-avatar {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            font-weight: 700;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .faculty-avatar.a1 {
+            background: linear-gradient(135deg, #c9a84c33, #c9a84c11);
+            color: var(--gold);
+        }
+
+        .faculty-avatar.a2 {
+            background: linear-gradient(135deg, #4ade8033, #4ade8011);
+            color: #4ade80;
+        }
+
+        .faculty-avatar.a3 {
+            background: linear-gradient(135deg, #a78bfa33, #a78bfa11);
+            color: #a78bfa;
+        }
+
+        .faculty-avatar.a4 {
+            background: linear-gradient(135deg, #f472b633, #f472b611);
+            color: #f472b6;
+        }
+
+        .faculty-card h4 {
+            font-size: 1.05rem;
+            margin-bottom: 4px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+
+        .faculty-card .dept {
+            font-size: 0.78rem;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .faculty-card .bio {
+            font-size: 0.82rem;
+            color: rgba(255, 255, 255, 0.45);
+            line-height: 1.6;
+        }
+
+        /* ═══════ CAMPUS ═══════ */
+        .campus {
+            background: var(--ivory);
+        }
+
+        .campus-header {
+            text-align: center;
+            margin-bottom: 72px;
+        }
+
+        .campus-header .section-subtitle {
+            margin: 0 auto;
+        }
+
+        .campus-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .campus-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .campus-card-img {
+            height: 180px;
+            overflow: hidden;
+        }
+
+        .campus-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .campus-card:hover .campus-card-img img {
+            transform: scale(1.06);
+        }
+
+        .campus-card-body {
+            padding: 28px 28px 32px;
+        }
+
+        .campus-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .campus-card .icon-wrap {
+            font-size: 1.8rem;
+            margin-bottom: 14px;
+        }
+
+        .campus-card h4 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            color: var(--navy);
+        }
+
+        .campus-card p {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* ═══════ ADMISSIONS ═══════ */
+        .admissions {
+            background: var(--navy);
+            color: var(--ivory);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .admissions::before {
+            content: '';
+            position: absolute;
+            top: -200px;
+            right: -200px;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(201, 168, 76, 0.06), transparent);
+            border-radius: 50%;
+        }
+
+        .admissions .section-title {
+            color: var(--ivory);
+        }
+
+        .admissions .section-subtitle {
+            color: var(--text-light);
+        }
+
+        .admissions-header {
+            text-align: center;
+            margin-bottom: 72px;
+        }
+
+        .admissions-header .section-subtitle {
+            margin: 0 auto;
+        }
+
+        .admissions-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 64px;
+            align-items: start;
+        }
+
+        .admission-steps {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .admission-step {
+            display: flex;
+            gap: 20px;
+            padding: 28px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: var(--radius-md);
+            transition: var(--transition);
+        }
+
+        .admission-step:hover {
+            background: rgba(201, 168, 76, 0.06);
+            border-color: rgba(201, 168, 76, 0.2);
+        }
+
+        .step-number {
+            width: 44px;
+            height: 44px;
+            min-width: 44px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: var(--navy);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.1rem;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .admission-step h4 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            margin-bottom: 4px;
+        }
+
+        .admission-step p {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.45);
+            line-height: 1.6;
+        }
+
+        .admission-sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .sidebar-card {
+            padding: 36px 28px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: var(--radius-lg);
+        }
+
+        .sidebar-card h4 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            margin-bottom: 16px;
+            font-size: 1.05rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .sidebar-card p,
+        .sidebar-card li {
+            font-size: 0.88rem;
+            color: rgba(255, 255, 255, 0.5);
+            line-height: 1.7;
+        }
+
+        .sidebar-card ul {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .sidebar-card li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .sidebar-card li::before {
+            content: '✦';
+            color: var(--gold);
+            font-size: 0.7rem;
+        }
+
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px 32px;
+            margin-top: 12px;
+            background: #25d366;
+            color: white;
+            border-radius: 60px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .whatsapp-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.3);
+        }
+
+        /* ═══════ CTA ═══════ */
+        .cta-section {
+            background: linear-gradient(135deg, var(--navy) 0%, #0d1f3c 50%, var(--navy) 100%);
+            color: var(--ivory);
+            text-align: center;
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(circle at 30% 50%, rgba(201, 168, 76, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 70% 50%, rgba(232, 115, 42, 0.08) 0%, transparent 50%);
+        }
+
+        .cta-bg-image {
+            position: absolute;
+            inset: 0;
+            background: url('https://images.unsplash.com/photo-1523050854058-8df90110c476?w=1920&q=80') center/cover no-repeat;
+            opacity: 0.06;
+        }
+
+        .cta-section .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-section h2 {
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            margin-bottom: 16px;
+            color: var(--ivory);
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 560px;
+            margin: 0 auto 40px;
+        }
+
+        .cta-btns {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* ═══════ FOOTER ═══════ */
+        .footer {
+            background: #060e1a;
+            color: rgba(255, 255, 255, 0.5);
+            padding: 80px 0 32px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 64px;
+        }
+
+        .footer-brand h3 {
+            font-size: 1.4rem;
+            color: var(--ivory);
+            margin-bottom: 16px;
+        }
+
+        .footer-brand p {
+            font-size: 0.88rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .footer-col h5 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.82rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        .footer-col ul {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-col a {
+            font-size: 0.88rem;
+            color: rgba(255, 255, 255, 0.45);
+            transition: var(--transition-fast);
+        }
+
+        .footer-col a:hover {
+            color: var(--gold);
+        }
+
+        .footer-bottom {
+            padding-top: 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 0.82rem;
+        }
+
+        /* ═══════ SCROLL ANIMATIONS ═══════ */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ═══════ FLOATING WHATSAPP ═══════ */
+        .floating-wa {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            z-index: 900;
+            width: 60px;
+            height: 60px;
+            background: #25d366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            color: white;
+            box-shadow: 0 6px 24px rgba(37, 211, 102, 0.4);
+            cursor: pointer;
+            transition: var(--transition);
+            animation: waBounce 2s ease-in-out infinite;
+        }
+
+        .floating-wa:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 36px rgba(37, 211, 102, 0.5);
+        }
+
+        @keyframes waBounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-6px);
+            }
+        }
+
+        /* ═══════ COURSE DETAIL MODAL ═══════ */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(10, 22, 40, 0.85);
+            backdrop-filter: blur(12px);
+            z-index: 2000;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 40px 20px;
+            overflow-y: auto;
+        }
+
+        .modal-overlay.open {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--navy-mid);
+            border: 1px solid rgba(201, 168, 76, 0.15);
+            border-radius: var(--radius-xl);
+            max-width: 900px;
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+            animation: modalIn 0.4s ease;
+        }
+
+        @keyframes modalIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px) scale(0.97);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .modal-hero {
+            height: 240px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .modal-hero img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .modal-hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, var(--navy-mid), transparent);
+            display: flex;
+            align-items: flex-end;
+            padding: 32px 40px;
+        }
+
+        .modal-hero-overlay h2 {
+            color: var(--ivory);
+            font-size: 1.8rem;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition-fast);
+            z-index: 3;
+        }
+
+        .modal-close:hover {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .modal-body {
+            padding: 40px;
+        }
+
+        .modal-badges {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 28px;
+        }
+
+        .modal-badge {
+            padding: 8px 18px;
+            border-radius: 60px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .modal-badge.duration {
+            background: rgba(201, 168, 76, 0.15);
+            color: var(--gold);
+            border: 1px solid rgba(201, 168, 76, 0.2);
+        }
+
+        .modal-badge.degree {
+            background: rgba(74, 222, 128, 0.1);
+            color: #4ade80;
+            border: 1px solid rgba(74, 222, 128, 0.15);
+        }
+
+        .modal-badge.fee {
+            background: rgba(232, 115, 42, 0.1);
+            color: var(--saffron);
+            border: 1px solid rgba(232, 115, 42, 0.15);
+        }
+
+        .modal-desc {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            line-height: 1.9;
+            margin-bottom: 32px;
+        }
+
+        .modal-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+        }
+
+        .modal-section {
+            margin-bottom: 24px;
+        }
+
+        .modal-section h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--gold);
+            margin-bottom: 16px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(201, 168, 76, 0.15);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .modal-section ul {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .modal-section li {
+            font-size: 0.86rem;
+            color: rgba(255, 255, 255, 0.55);
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            line-height: 1.6;
+        }
+
+        .modal-section li::before {
+            content: '▹';
+            color: var(--gold);
+            font-size: 0.8rem;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+
+        .modal-fee-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 8px;
+        }
+
+        .modal-fee-table th {
+            text-align: left;
+            padding: 10px 14px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--gold);
+            background: rgba(201, 168, 76, 0.08);
+            border-bottom: 1px solid rgba(201, 168, 76, 0.15);
+        }
+
+        .modal-fee-table td {
+            padding: 10px 14px;
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.6);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+        }
+
+        .modal-fee-table tr:hover td {
+            background: rgba(201, 168, 76, 0.04);
+        }
+
+        .modal-lab-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .modal-lab-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 14px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--radius-sm);
+            font-size: 0.82rem;
+            color: rgba(255, 255, 255, 0.55);
+        }
+
+        .modal-lab-item .lab-icon {
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            background: rgba(201, 168, 76, 0.12);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            flex-shrink: 0;
+        }
+
+        .modal-cta {
+            display: flex;
+            gap: 12px;
+            margin-top: 32px;
+            padding-top: 28px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            flex-wrap: wrap;
+        }
+
+        /* ═══════ RESPONSIVE ═══════ */
+        @media (max-width: 1024px) {
+            .schools-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .faculty-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .admissions-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .campus-strip-inner {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .modal-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section-pad {
+                padding: 80px 0;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .hero-stats .container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .stat-item:nth-child(2) {
+                border-right: none;
+            }
+
+            .placement-metrics {
+                grid-template-columns: 1fr;
+            }
+
+            .placement-extras {
+                grid-template-columns: 1fr;
+            }
+
+            .campus-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .campus-strip-inner {
+                grid-template-columns: 1fr;
+            }
+
+            .faculty-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 2.6rem;
+            }
+
+            .mbbs-features {
+                grid-template-columns: 1fr;
+            }
+
+            .modal-body {
+                padding: 24px;
+            }
+
+            .modal-hero {
+                height: 180px;
+            }
+
+            .modal-lab-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .program-detail-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="preloader-logo">NIT</div>
+        <div class="preloader-text">Nitish Institute of Technology & Medical</div>
+        <div class="preloader-bar"></div>
+    </div>
+
+    <!-- FLOATING WHATSAPP -->
+    <a href="https://wa.me/919876543210?text=Hi%2C%20I%20want%20to%20know%20more%20about%20NIT%20admissions"
+        target="_blank" class="floating-wa" id="floatingWa" aria-label="Chat on WhatsApp">💬</a>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+        <a href="#home" onclick="closeMobile()">Home</a>
+        <a href="#schools" onclick="closeMobile()">Schools</a>
+        <a href="#programs" onclick="closeMobile()">Programs</a>
+        <a href="#placements" onclick="closeMobile()">Placements</a>
+        <a href="#faculty" onclick="closeMobile()">Faculty</a>
+        <a href="#campus" onclick="closeMobile()">Campus</a>
+        <a href="#admissions" onclick="closeMobile()">Admissions</a>
+    </div>
+
+    <!-- COURSE DETAIL MODAL -->
+    <div class="modal-overlay" id="courseModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+            <div class="modal-hero">
+                <img id="modalImage" src="" alt="Course">
+                <div class="modal-hero-overlay">
+                    <h2 id="modalTitle"></h2>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-badges" id="modalBadges"></div>
+                <p class="modal-desc" id="modalDesc"></p>
+                <div class="modal-grid">
+                    <div>
+                        <div class="modal-section">
+                            <h4>📘 Key Syllabus Highlights</h4>
+                            <ul id="modalSyllabus"></ul>
+                        </div>
+                        <div class="modal-section">
+                            <h4>🎯 Career Prospects</h4>
+                            <ul id="modalCareer"></ul>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="modal-section">
+                            <h4>💰 Fee Structure</h4>
+                            <table class="modal-fee-table" id="modalFees">
+                                <thead>
+                                    <tr>
+                                        <th>Component</th>
+                                        <th>Amount (₹)</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                        <div class="modal-section">
+                            <h4>🔬 Labs & Facilities</h4>
+                            <div class="modal-lab-grid" id="modalLabs"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-cta">
+                    <a href="#admissions" class="btn-primary" onclick="closeModal()">Apply Now →</a>
+                    <a href="https://wa.me/919876543210?text=Hi%2C%20I%20want%20to%20know%20about%20NIT%20admissions"
+                        target="_blank" class="btn-outline">💬 Ask on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="nav-logo">
+                <div class="nav-logo-icon">N</div>
+                <div class="nav-logo-text">
+                    <h3>NIT</h3>
+                    <span>Institute of Technology & Medical</span>
+                </div>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#schools">Schools</a>
+                <a href="#programs">Programs</a>
+                <a href="#placements">Placements</a>
+                <a href="#faculty">Faculty</a>
+                <a href="#campus">Campus</a>
+                <a href="#admissions" class="nav-cta">Apply Now</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════ HERO ═══════ -->
+    <section class="hero" id="home">
+        <div class="hero-bg-image"></div>
+        <div class="hero-bg"></div>
+        <div class="hero-grid"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <span class="dot"></span>
+                Admissions 2026–27 Open
+            </div>
+            <h1>
+                Where <span class="highlight">Technology</span><br>
+                Meets <span class="highlight">Medicine</span>
+            </h1>
+            <p>
+                Nitish Institute of Technology & Medical is a next-generation Indian institution fostering engineers,
+                doctors, and innovators ready to shape the future.
+            </p>
+            <div class="hero-btns">
+                <a href="#programs" class="btn-primary">Explore Programs →</a>
+                <a href="#admissions" class="btn-outline">Apply for 2026</a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="container">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="96">0</div>
+                    <div class="stat-label">Placement Rate (%)</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="15">0</div>
+                    <div class="stat-label">Programs Offered</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="120">0</div>
+                    <div class="stat-label">Acre Smart Campus</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="50">0</div>
+                    <div class="stat-label">Top Recruiters</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ CAMPUS IMAGE STRIP ═══════ -->
+    <section class="campus-strip">
+        <div class="campus-strip-inner">
+            <div class="campus-strip-item">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80"
+                    alt="Modern Campus Building" loading="lazy">
+                <div class="overlay"><span>Modern Architecture</span></div>
+            </div>
+            <div class="campus-strip-item">
+                <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&q=80" alt="Research Lab"
+                    loading="lazy">
+                <div class="overlay"><span>Research Labs</span></div>
+            </div>
+            <div class="campus-strip-item">
+                <img src="https://images.unsplash.com/photo-1519452635265-7b1fbfd1e4e0?w=600&q=80"
+                    alt="Medical Facility" loading="lazy">
+                <div class="overlay"><span>Medical Simulation</span></div>
+            </div>
+            <div class="campus-strip-item">
+                <img src="https://images.unsplash.com/photo-1541829070764-84a7d30dd3f3?w=600&q=80" alt="Library"
+                    loading="lazy">
+                <div class="overlay"><span>Digital Library</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ SCHOOLS ═══════ -->
+    <section class="schools section-pad" id="schools">
+        <div class="container">
+            <div class="schools-header reveal">
+                <div class="section-label">Academic Excellence</div>
+                <h2 class="section-title">Flagship Schools</h2>
+                <p class="section-subtitle">Three powerhouse faculties designed to produce industry-ready professionals
+                    and global thought leaders.</p>
+            </div>
+            <div class="schools-grid">
+                <div class="school-card reveal">
+                    <div class="school-card-image">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80"
+                            alt="Engineering Lab" loading="lazy">
+                    </div>
+                    <div class="school-card-body">
+                        <div class="school-icon eng">⚡</div>
+                        <h3>School of Engineering & Emerging Technologies</h3>
+                        <p>Future-focused engineering programs integrating AI, robotics, cyber security, and data
+                            science with rigorous foundational training.</p>
+                        <div class="school-programs">
+                            <span class="tag">AI & ML</span>
+                            <span class="tag">Data Science</span>
+                            <span class="tag">Cyber Security</span>
+                            <span class="tag">Robotics</span>
+                            <span class="tag">Mechanical</span>
+                            <span class="tag">Electrical</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="school-card reveal">
+                    <div class="school-card-image">
+                        <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&q=80"
+                            alt="Medical Sciences" loading="lazy">
+                    </div>
+                    <div class="school-card-body">
+                        <div class="school-icon med">🏥</div>
+                        <h3>School of Medical Sciences & Healthcare</h3>
+                        <p>Comprehensive medical education with clinical training at affiliated multi-specialty
+                            hospitals, simulation labs, and patient-centered curriculum.</p>
+                        <div class="school-programs">
+                            <span class="tag">MBBS</span>
+                            <span class="tag">B.Sc Nursing</span>
+                            <span class="tag">BPT</span>
+                            <span class="tag">DMLT</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="school-card reveal">
+                    <div class="school-card-image">
+                        <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=600&q=80"
+                            alt="Applied Sciences" loading="lazy">
+                    </div>
+                    <div class="school-card-body">
+                        <div class="school-icon sci">🔬</div>
+                        <h3>School of Applied Sciences & Research</h3>
+                        <p>Research-intensive programs in biotechnology and microbiology, bridging fundamental sciences
+                            with real-world innovation and discovery.</p>
+                        <div class="school-programs">
+                            <span class="tag">Biotechnology</span>
+                            <span class="tag">Microbiology</span>
+                            <span class="tag">Research Labs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ PROGRAMS ═══════ -->
+    <section class="programs section-pad" id="programs">
+        <div class="container">
+            <div class="programs-header reveal">
+                <div class="section-label">Programs</div>
+                <h2 class="section-title">Career-Defining Programs</h2>
+                <p class="section-subtitle">Industry-integrated curricula designed with one clear goal: your future.
+                    Click any program for full details.</p>
+            </div>
+            <div class="program-tabs reveal">
+                <button class="program-tab active" data-tab="engineering" id="tabEngineering">Engineering</button>
+                <button class="program-tab" data-tab="medical" id="tabMedical">Medical Sciences</button>
+                <button class="program-tab" data-tab="applied" id="tabApplied">Applied Sciences</button>
+            </div>
+
+            <!-- Engineering Panel -->
+            <div class="program-panel active" id="engineering">
+                <div class="programs-list">
+                    <div class="program-item reveal" onclick="openCourseModal('btech-cse-ai')">
+                        <div>
+                            <h4>B.Tech Computer Science Engineering (AI & ML)</h4>
+                            <div class="meta">
+                                <span>⏱ 4 Years</span><span>🎓 B.Tech</span><span>💰 ₹1.8L/yr</span><span>📍
+                                    Industry-Integrated</span>
+                            </div>
+                        </div>
+                        <div class="arrow">→</div>
+                    </div>
+                    <div class="program-item reveal" onclick="openCourseModal('btech-ds')">
+                        <div>
+                            <h4>B.Tech Data Science & Analytics</h4>
+                            <div class="meta">
+                                <span>⏱ 4 Years</span><span>🎓 B.Tech</span><span>💰 ₹1.7L/yr</span><span>📍
+                                    Career-Focused</span>
+                            </div>
+                        </div>
+                        <div class="arrow">→</div>
+                    </div>
+                    <div class="program-item reveal" onclick="openCourseModal('btech-cyber')">
+                        <div>
+                            <h4>B.Tech Cyber Security</h4>
+                            <div class="meta">
+                                <span>⏱ 4 Years</span><span>🎓 B.Tech</span><span>💰 ₹1.7L/yr</span><span>📍
+                                    Industry-Integrated</span>
+                            </div>
+                        </div>
+                        <div class="arrow">→</div>
+                    </div>
+                    <div class="program-item reveal" onclick="openCourseModal('btech-robotics')">
+                        <div>
+                            <h4>B.Tech Robotics & Automation</h4>
+                            <div class="meta">
+                                <span>⏱ 4 Years</span><span>🎓 B.Tech</span><span>💰 ₹1.8L/yr</span><span>📍
+                                    Future-Tech</span>
+                            </div>
+                        </div>
+                        <div class="arrow">→</div>
+                    </div>
+                    <div class="program-item reveal" onclick="openCourseModal('btech-mech')">
+                        <div>
+                            <h4>B.Tech Mechanical Engineering</h4>
+                            <div class="meta">
+                                <span>⏱ 4 Years</span><span>🎓 B.Tech</span><span>💰 ₹1.5L/yr</span><span>📍
+                                    Career-Focused</span>
+                            </div>
+                        </div>
+                        <div class="arrow">→</div>
+                    </div>
+                    <div class="program-item reveal" onclick="openCourseModal('btech-ee')">
+                        <div>
+                            <h4>B.Tech Electrical Engineering</h4>
+                            <div class="meta">
+                                <span>⏱ 4 Years</span><span>🎓 B.Tech</span><span>💰 ₹1.5L/yr</span><span>📍
+                                    Industry-Integrated</span>
+                            </div>
+                        </div>
+                        <div class="arrow">→</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Medical Panel -->
+            <div class="program-panel" id="medical">
+                <div class="programs-list">
+                    <div class="program-item reveal" onclick="openCourseModal('mbbs')">
+                        <div>
+                            <h4>MBBS – Bachelor of Medicine & Bachelor of Surgery</h4>
+                            <div class="meta">
+                                <span>⏱ 5.5 Years (incl. Internship)</span><span>🎓 MBBS</span><span>💰
+                                    ₹10–15L/yr*</span><span>🏥 Clinical Training</span>
+                            </div>
+                        </div>
+                        <div class="arrow">→</div>
+                    </div>
+                    <div class="program-item reveal" onclick="openCourseModal('bsc-nursing')">
+                        <div>
+                            <h4>B.Sc Nursing</h4>
+                            <div class="meta">
+                                <span>⏱ 4 Years</span><span>🎓 B.Sc</span><span>💰 ₹1.2L/yr</span><span>🏥 Hospital
+                                    Training</span>
+                            </div>
+                        </div>
+                        <div class="arrow">→</div>
+                    </div>
+                    <div class="program-item reveal" onclick="openCourseModal('bpt')">
+                        <div>
+                            <h4>BPT – Bachelor of Physiotherapy</h4>
+                            <div class="meta">
+                                <span>⏱ 4.5 Years</span><span>🎓 BPT</span><span>💰 ₹1.2L/yr</span><span>📍 Clinical
+                                    Practice</span>
+                            </div>
+                        </div>
+                        <div class="arrow">→</div>
+                    </div>
+                    <div class="program-item reveal" onclick="openCourseModal('dmlt')">
+                        <div>
+                            <h4>DMLT – Diploma in Medical Lab Technology</h4>
+                            <div class="meta">
+                                <span>⏱ 2 Years</span><span>🎓 Diploma</span><span>💰 ₹80K/yr</span><span>🔬
+                                    Lab-Intensive</span>
+                            </div>
+                        </div>
+                        <div class="arrow">→</div>
+                    </div>
+                </div>
+                <!-- MBBS Highlight -->
+                <div class="mbbs-highlight reveal">
+                    <h3>MBBS — Flagship Medical Program</h3>
+                    <p>A rigorous 5.5-year medical program designed to produce compassionate, skilled physicians.
+                        Students receive clinical training in an affiliated multi-specialty hospital with exposure to
+                        diverse patient cases from day one.</p>
+                    <div class="mbbs-features">
+                        <div class="mbbs-feature">
+                            <div class="icon">🏥</div>
+                            <span>Affiliated Multi-Specialty Hospital</span>
+                        </div>
+                        <div class="mbbs-feature">
+                            <div class="icon">🧪</div>
+                            <span>Modern Simulation Centers</span>
+                        </div>
+                        <div class="mbbs-feature">
+                            <div class="icon">🩺</div>
+                            <span>Clinical Training from Year 1</span>
+                        </div>
+                        <div class="mbbs-feature">
+                            <div class="icon">📚</div>
+                            <span>Integrated Anatomy & Pathology Labs</span>
+                        </div>
+                        <div class="mbbs-feature">
+                            <div class="icon">🔬</div>
+                            <span>Research Opportunities</span>
+                        </div>
+                        <div class="mbbs-feature">
+                            <div class="icon">🌐</div>
+                            <span>Global Elective Exchanges</span>
+                        </div>
+                    </div>
+                    <div class="mbbs-note">
+                        ⚠ Program subject to regulatory approvals as per NMC (National Medical Commission) guidelines.
+                        Admissions contingent upon receipt of necessary permissions.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Applied Sciences Panel -->
+            <div class="program-panel" id="applied">
+                <div class="programs-list">
+                    <div class="program-item reveal" onclick="openCourseModal('bsc-biotech')">
+                        <div>
+                            <h4>B.Sc Biotechnology</h4>
+                            <div class="meta">
+                                <span>⏱ 3 Years</span><span>🎓 B.Sc</span><span>💰 ₹90K/yr</span><span>🔬
+                                    Research-Driven</span>
+                            </div>
+                        </div>
+                        <div class="arrow">→</div>
+                    </div>
+                    <div class="program-item reveal" onclick="openCourseModal('bsc-micro')">
+                        <div>
+                            <h4>B.Sc Microbiology</h4>
+                            <div class="meta">
+                                <span>⏱ 3 Years</span><span>🎓 B.Sc</span><span>💰 ₹85K/yr</span><span>🔬
+                                    Lab-Intensive</span>
+                            </div>
+                        </div>
+                        <div class="arrow">→</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ PLACEMENTS ═══════ -->
+    <section class="placements section-pad" id="placements">
+        <div class="container">
+            <div class="placements-header reveal">
+                <div class="section-label">Career Outcomes</div>
+                <h2 class="section-title">Placement Excellence</h2>
+                <p class="section-subtitle">Our graduates are recruited by India's leading technology firms and top
+                    healthcare institutions.</p>
+            </div>
+            <div class="placement-metrics reveal">
+                <div class="metric-card">
+                    <div class="metric-value">96%+</div>
+                    <div class="metric-label">Placement Rate</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">₹22–25L</div>
+                    <div class="metric-label">Highest Package (LPA)</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">₹7–8L</div>
+                    <div class="metric-label">Average Package (LPA)</div>
+                </div>
+            </div>
+            <div class="placement-extras reveal">
+                <div class="placement-extra-card">
+                    <h4>🚀 Internship Pipeline</h4>
+                    <ul>
+                        <li>Mandatory industry internships from 3rd year</li>
+                        <li>6-month clinical rotations for medical students</li>
+                        <li>Paid internship opportunities with partner companies</li>
+                        <li>International internship exchange program</li>
+                        <li>Startup incubation & entrepreneurship mentoring</li>
+                    </ul>
+                </div>
+                <div class="placement-extra-card">
+                    <h4>🎯 Skill Development Programs</h4>
+                    <ul>
+                        <li>Industry-certified courses (AWS, Google, Microsoft)</li>
+                        <li>Soft skills & communication workshops</li>
+                        <li>Mock interview & resume building sessions</li>
+                        <li>Hackathons & competitive coding bootcamps</li>
+                        <li>Clinical skills certification for medical students</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="recruiters-title reveal">Trusted by Leading Recruiters</div>
+            <div class="recruiters-grid reveal">
+                <span class="recruiter-badge">TCS</span>
+                <span class="recruiter-badge">Infosys</span>
+                <span class="recruiter-badge">Wipro</span>
+                <span class="recruiter-badge">HCL Technologies</span>
+                <span class="recruiter-badge">Apollo Hospitals</span>
+                <span class="recruiter-badge">Fortis Healthcare</span>
+                <span class="recruiter-badge">Max Healthcare</span>
+                <span class="recruiter-badge">Tech Mahindra</span>
+                <span class="recruiter-badge">Cognizant</span>
+                <span class="recruiter-badge">Emerging Startups</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ FACULTY ═══════ -->
+    <section class="faculty section-pad" id="faculty">
+        <div class="container">
+            <div class="faculty-header reveal">
+                <div class="section-label">Our Mentors</div>
+                <h2 class="section-title">Distinguished Faculty</h2>
+                <p class="section-subtitle">Learn from scholars with IIT, NIT, and AIIMS pedigrees, bringing 10+ years
+                    of academic and industry experience.</p>
+            </div>
+            <div class="faculty-grid">
+                <div class="faculty-card reveal">
+                    <div class="faculty-avatar a1">RS</div>
+                    <h4>Dr. Rajesh Sharma</h4>
+                    <div class="dept">Computer Science & AI</div>
+                    <div class="bio">Ph.D. IIT Delhi · 14 years in AI/ML research · Former Lead Scientist at DRDO</div>
+                </div>
+                <div class="faculty-card reveal">
+                    <div class="faculty-avatar a2">PM</div>
+                    <h4>Dr. Priya Mehta</h4>
+                    <div class="dept">Medical Sciences</div>
+                    <div class="bio">MBBS & MD AIIMS · 12 years clinical & teaching · Specialization in Internal
+                        Medicine</div>
+                </div>
+                <div class="faculty-card reveal">
+                    <div class="faculty-avatar a3">AK</div>
+                    <h4>Prof. Anil Kumar</h4>
+                    <div class="dept">Robotics & Automation</div>
+                    <div class="bio">M.Tech NIT Trichy · 16 years in robotics · IEEE Senior Member · 45+ publications
+                    </div>
+                </div>
+                <div class="faculty-card reveal">
+                    <div class="faculty-avatar a4">SK</div>
+                    <h4>Dr. Sunita Kaur</h4>
+                    <div class="dept">Biotechnology</div>
+                    <div class="bio">Ph.D. IIT Bombay · 11 years in genomics research · DBT Young Investigator Awardee
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ CAMPUS ═══════ -->
+    <section class="campus section-pad" id="campus">
+        <div class="container">
+            <div class="campus-header reveal">
+                <div class="section-label">Life at NIT</div>
+                <h2 class="section-title">A Campus Built for the Future</h2>
+                <p class="section-subtitle">120 acres of smart infrastructure in Karimpur, Punjab — strategically
+                    located near Chandigarh, Ludhiana, and Delhi.</p>
+            </div>
+            <div class="campus-grid">
+                <div class="campus-card reveal">
+                    <div class="campus-card-img">
+                        <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=500&q=80"
+                            alt="Smart Engineering Labs" loading="lazy">
+                    </div>
+                    <div class="campus-card-body">
+                        <div class="icon-wrap">🧠</div>
+                        <h4>Smart Engineering Labs</h4>
+                        <p>IoT-enabled labs with AI workstations, 3D printers, and cloud computing clusters for hands-on
+                            learning.</p>
+                    </div>
+                </div>
+                <div class="campus-card reveal">
+                    <div class="campus-card-img">
+                        <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=500&q=80"
+                            alt="Medical Simulation Center" loading="lazy">
+                    </div>
+                    <div class="campus-card-body">
+                        <div class="icon-wrap">🏥</div>
+                        <h4>Medical Simulation Center</h4>
+                        <p>State-of-the-art simulation labs with high-fidelity manikins, virtual anatomy tables, and
+                            clinical skills training.</p>
+                    </div>
+                </div>
+                <div class="campus-card reveal">
+                    <div class="campus-card-img">
+                        <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=500&q=80"
+                            alt="Affiliated Hospital" loading="lazy">
+                    </div>
+                    <div class="campus-card-body">
+                        <div class="icon-wrap">🏨</div>
+                        <h4>Affiliated Hospital</h4>
+                        <p>Multi-specialty hospital on campus providing clinical exposure, patient interaction, and
+                            real-world medical training.</p>
+                    </div>
+                </div>
+                <div class="campus-card reveal">
+                    <div class="campus-card-img">
+                        <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=500&q=80"
+                            alt="Modern Hostels" loading="lazy">
+                    </div>
+                    <div class="campus-card-body">
+                        <div class="icon-wrap">🏠</div>
+                        <h4>Modern Hostels</h4>
+                        <p>Air-conditioned residences with Wi-Fi, study lounges, recreation rooms, and 24/7 security for
+                            a safe living experience.</p>
+                    </div>
+                </div>
+                <div class="campus-card reveal">
+                    <div class="campus-card-img">
+                        <img src="https://images.unsplash.com/photo-1461896836934-bd45ba3e7781?w=500&q=80"
+                            alt="Sports & Wellness" loading="lazy">
+                    </div>
+                    <div class="campus-card-body">
+                        <div class="icon-wrap">🏅</div>
+                        <h4>Sports & Wellness</h4>
+                        <p>Olympic-standard sports facilities including cricket grounds, basketball courts, swimming
+                            pool, and fitness center.</p>
+                    </div>
+                </div>
+                <div class="campus-card reveal">
+                    <div class="campus-card-img">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&q=80"
+                            alt="Festivals & Culture" loading="lazy">
+                    </div>
+                    <div class="campus-card-body">
+                        <div class="icon-wrap">🎪</div>
+                        <h4>Festivals & Culture</h4>
+                        <p>Annual tech fests, medical conferences, cultural festivals, and hackathons that foster
+                            creativity and community.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ ADMISSIONS ═══════ -->
+    <section class="admissions section-pad" id="admissions">
+        <div class="container">
+            <div class="admissions-header reveal">
+                <div class="section-label">Join NIT</div>
+                <h2 class="section-title">Admissions 2026–27</h2>
+                <p class="section-subtitle">A transparent, merit-driven process designed to identify and nurture the
+                    brightest minds.</p>
+            </div>
+            <div class="admissions-grid">
+                <div class="admission-steps">
+                    <div class="admission-step reveal">
+                        <div class="step-number">1</div>
+                        <div>
+                            <h4>Online Application</h4>
+                            <p>Complete the application form with academic records, personal details, and program
+                                preference.</p>
+                        </div>
+                    </div>
+                    <div class="admission-step reveal">
+                        <div class="step-number">2</div>
+                        <div>
+                            <h4>Entrance Exam / Merit Evaluation</h4>
+                            <p>Based on JEE/NEET scores or NIT's own aptitude assessment, depending on the program
+                                applied for.</p>
+                        </div>
+                    </div>
+                    <div class="admission-step reveal">
+                        <div class="step-number">3</div>
+                        <div>
+                            <h4>Counselling & Seat Allotment</h4>
+                            <p>Attend counselling rounds for document verification, program selection, and final seat
+                                allotment.</p>
+                        </div>
+                    </div>
+                    <div class="admission-step reveal">
+                        <div class="step-number">4</div>
+                        <div>
+                            <h4>Fee Payment & Confirmation</h4>
+                            <p>Secure your seat with transparent fee payment. EMI and education loan assistance
+                                available.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="admission-sidebar">
+                    <div class="sidebar-card reveal">
+                        <h4>🎓 Scholarships</h4>
+                        <ul>
+                            <li>Merit-based scholarships up to 100% tuition</li>
+                            <li>Sports excellence scholarship</li>
+                            <li>Economically weaker section (EWS) fee waiver</li>
+                            <li>Women in STEM scholarship</li>
+                        </ul>
+                    </div>
+                    <div class="sidebar-card reveal">
+                        <h4>📋 Key Dates</h4>
+                        <ul>
+                            <li>Applications Open: May 2026</li>
+                            <li>Last Date: July 2026</li>
+                            <li>Counselling: August 2026</li>
+                            <li>Session Begins: September 2026</li>
+                        </ul>
+                    </div>
+                    <div class="sidebar-card reveal">
+                        <h4>💬 Need Help?</h4>
+                        <p>Connect directly with our admissions team for instant guidance.</p>
+                        <a href="https://wa.me/919876543210?text=Hi%2C%20I%20want%20to%20know%20more%20about%20NIT%20admissions"
+                            target="_blank">
+                            <button class="whatsapp-btn" id="waContactBtn">💬 Chat on WhatsApp</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ CTA ═══════ -->
+    <section class="cta-section">
+        <div class="cta-bg-image"></div>
+        <div class="container reveal">
+            <h2>Your Future Starts at <span class="text-gold">NIT</span></h2>
+            <p>Join India's most future-ready institute combining technology, medicine, and innovation.</p>
+            <div class="cta-btns">
+                <a href="#admissions" class="btn-primary">Apply Now →</a>
+                <a href="#" class="btn-outline" id="brochureBtn">📄 Download Brochure</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ FOOTER ═══════ -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>NIT</h3>
+                    <p>Nitish Institute of Technology & Medical<br>Karimpur, Punjab, India<br>Near Chandigarh · Ludhiana
+                        · Delhi</p>
+                    <p style="color: var(--gold); font-size: 0.82rem;">Building Tomorrow's Engineers & Doctors</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Programs</h5>
+                    <ul>
+                        <li><a href="#programs">B.Tech CSE (AI & ML)</a></li>
+                        <li><a href="#programs">B.Tech Data Science</a></li>
+                        <li><a href="#programs">MBBS</a></li>
+                        <li><a href="#programs">B.Sc Nursing</a></li>
+                        <li><a href="#programs">B.Sc Biotechnology</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="#schools">Schools</a></li>
+                        <li><a href="#placements">Placements</a></li>
+                        <li><a href="#faculty">Faculty</a></li>
+                        <li><a href="#campus">Campus</a></li>
+                        <li><a href="#admissions">Admissions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Contact</h5>
+                    <ul>
+                        <li><a href="mailto:admissions@nit.edu.in">admissions@nit.edu.in</a></li>
+                        <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+                        <li><a href="#">Karimpur, Punjab, India</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Nitish Institute of Technology & Medical. All rights reserved.</span>
+                <span>Designed with precision · Built for the future</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════
+        //  COURSE DATA – DETAILED
+        // ═══════════════════════════════════
+        const courseData = {
+            'btech-cse-ai': {
+                title: 'B.Tech Computer Science Engineering (AI & ML)',
+                image: 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=900&q=80',
+                duration: '4 Years (8 Semesters)',
+                degree: 'Bachelor of Technology',
+                feePerYear: '₹1,80,000',
+                description: 'This flagship program prepares students to become leaders in artificial intelligence, machine learning, and data-driven decision making. With industry-aligned curriculum, students gain expertise in neural networks, deep learning, NLP, computer vision, and intelligent systems. Hands-on projects with real datasets and industry mentorship ensure graduates are job-ready from day one.',
+                syllabus: [
+                    'Sem 1–2: Mathematics, Physics, Programming in Python & C++, Data Structures',
+                    'Sem 3–4: Algorithms, DBMS, Operating Systems, Probability & Statistics, Linear Algebra',
+                    'Sem 5: Machine Learning, Artificial Intelligence, Computer Networks',
+                    'Sem 6: Deep Learning, NLP, Computer Vision, Cloud Computing',
+                    'Sem 7: Reinforcement Learning, Big Data Analytics, Electives (Robotics/IoT)',
+                    'Sem 8: Industry Project, Research Paper, Internship'
+                ],
+                career: [
+                    'AI/ML Engineer – ₹8–25 LPA',
+                    'Data Scientist – ₹7–20 LPA',
+                    'Machine Learning Researcher',
+                    'AI Product Manager',
+                    'Computer Vision Engineer',
+                    'NLP Specialist'
+                ],
+                fees: [
+                    { component: 'Tuition Fee', amount: '₹1,50,000/yr' },
+                    { component: 'Lab & Technology Fee', amount: '₹15,000/yr' },
+                    { component: 'Library & Digital Access', amount: '₹5,000/yr' },
+                    { component: 'Examination Fee', amount: '₹10,000/yr' },
+                    { component: 'Hostel (Optional)', amount: '₹60,000–80,000/yr' },
+                    { component: 'Total (Approx.)', amount: '₹1,80,000/yr' }
+                ],
+                labs: [
+                    { icon: '🤖', name: 'AI/ML Research Lab' },
+                    { icon: '💻', name: 'GPU Computing Cluster' },
+                    { icon: '☁️', name: 'Cloud & DevOps Lab' },
+                    { icon: '📊', name: 'Data Analytics Studio' },
+                    { icon: '🧠', name: 'Neural Networks Lab' },
+                    { icon: '🔌', name: 'IoT & Edge Computing Lab' }
+                ]
+            },
+            'btech-ds': {
+                title: 'B.Tech Data Science & Analytics',
+                image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&q=80',
+                duration: '4 Years (8 Semesters)',
+                degree: 'Bachelor of Technology',
+                feePerYear: '₹1,70,000',
+                description: 'A cutting-edge program focused on transforming raw data into actionable insights. Students master statistical modeling, predictive analytics, data visualization, and business intelligence. The curriculum integrates tools like Python, R, SQL, Tableau, Power BI, Hadoop, and Spark with real-world case studies from finance, healthcare, and e-commerce.',
+                syllabus: [
+                    'Sem 1–2: Mathematics, Statistics Fundamentals, Python, R Programming',
+                    'Sem 3–4: Probability, Database Systems, Data Warehousing, Linear Algebra',
+                    'Sem 5: Predictive Modeling, Data Mining, Machine Learning for DS',
+                    'Sem 6: Big Data Technologies (Hadoop/Spark), Data Visualization, Tableau/Power BI',
+                    'Sem 7: Time Series Analysis, Business Analytics, Electives (NLP/Deep Learning)',
+                    'Sem 8: Capstone Project, Research, Internship'
+                ],
+                career: [
+                    'Data Analyst – ₹5–12 LPA',
+                    'Data Scientist – ₹8–20 LPA',
+                    'Business Intelligence Analyst',
+                    'Analytics Consultant',
+                    'Data Engineer – ₹7–18 LPA',
+                    'Quantitative Analyst'
+                ],
+                fees: [
+                    { component: 'Tuition Fee', amount: '₹1,40,000/yr' },
+                    { component: 'Lab & Software Fee', amount: '₹15,000/yr' },
+                    { component: 'Library & Digital Access', amount: '₹5,000/yr' },
+                    { component: 'Examination Fee', amount: '₹10,000/yr' },
+                    { component: 'Hostel (Optional)', amount: '₹60,000–80,000/yr' },
+                    { component: 'Total (Approx.)', amount: '₹1,70,000/yr' }
+                ],
+                labs: [
+                    { icon: '📊', name: 'Data Analytics Lab' },
+                    { icon: '💾', name: 'Big Data Processing Lab' },
+                    { icon: '📈', name: 'Visualization Studio' },
+                    { icon: '🗄️', name: 'Database Systems Lab' },
+                    { icon: '🐍', name: 'Python/R Computing Lab' },
+                    { icon: '☁️', name: 'Cloud Analytics Lab' }
+                ]
+            },
+            'btech-cyber': {
+                title: 'B.Tech Cyber Security',
+                image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&q=80',
+                duration: '4 Years (8 Semesters)',
+                degree: 'Bachelor of Technology',
+                feePerYear: '₹1,70,000',
+                description: 'With cyber threats escalating globally, this program trains ethical hackers, security architects, and digital forensics experts. Students learn penetration testing, network security, cryptography, incident response, and compliance frameworks through simulated attack environments and industry-certified labs.',
+                syllabus: [
+                    'Sem 1–2: Programming (C/Python), Computer Fundamentals, Mathematics, Networking Basics',
+                    'Sem 3–4: Operating Systems Security, Cryptography, Data Structures, Network Security',
+                    'Sem 5: Ethical Hacking, Penetration Testing, Web Application Security',
+                    'Sem 6: Digital Forensics, Malware Analysis, Cloud Security',
+                    'Sem 7: Cyber Law & Compliance, IoT Security, Security Architecture, Electives',
+                    'Sem 8: Capstone Project, Industry Internship, CEH/CompTIA Certification Prep'
+                ],
+                career: [
+                    'Cyber Security Analyst – ₹6–15 LPA',
+                    'Ethical Hacker / Penetration Tester',
+                    'Security Architect – ₹12–25 LPA',
+                    'Digital Forensics Investigator',
+                    'SOC Analyst',
+                    'Information Security Consultant'
+                ],
+                fees: [
+                    { component: 'Tuition Fee', amount: '₹1,40,000/yr' },
+                    { component: 'Lab & Certification Fee', amount: '₹15,000/yr' },
+                    { component: 'Library & Digital Access', amount: '₹5,000/yr' },
+                    { component: 'Examination Fee', amount: '₹10,000/yr' },
+                    { component: 'Hostel (Optional)', amount: '₹60,000–80,000/yr' },
+                    { component: 'Total (Approx.)', amount: '₹1,70,000/yr' }
+                ],
+                labs: [
+                    { icon: '🛡️', name: 'Cyber Defense Lab' },
+                    { icon: '🔓', name: 'Penetration Testing Lab' },
+                    { icon: '🔍', name: 'Digital Forensics Lab' },
+                    { icon: '🌐', name: 'Network Security Lab' },
+                    { icon: '🐛', name: 'Malware Analysis Sandbox' },
+                    { icon: '☁️', name: 'Cloud Security Lab' }
+                ]
+            },
+            'btech-robotics': {
+                title: 'B.Tech Robotics & Automation',
+                image: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=900&q=80',
+                duration: '4 Years (8 Semesters)',
+                degree: 'Bachelor of Technology',
+                feePerYear: '₹1,80,000',
+                description: 'Design, build, and program the machines of the future. This program covers mechanical design, embedded systems, PLC programming, industrial automation, drone technology, and autonomous systems. Students work with robotic arms, mobile robots, and automated manufacturing systems in hands-on project labs.',
+                syllabus: [
+                    'Sem 1–2: Engineering Mathematics, Physics, Basic Electronics, Workshop Practice',
+                    'Sem 3–4: Mechanics of Machines, Sensors & Actuators, Microcontrollers, Control Systems',
+                    'Sem 5: Industrial Robotics, PLC & SCADA, Embedded Systems Design',
+                    'Sem 6: Computer Vision for Robotics, ROS (Robot Operating System), AI in Automation',
+                    'Sem 7: Autonomous Systems, Drone Technology, Industry 4.0, Electives',
+                    'Sem 8: Robotics Capstone Project, Industry Internship'
+                ],
+                career: [
+                    'Robotics Engineer – ₹6–18 LPA',
+                    'Automation Engineer – ₹5–14 LPA',
+                    'Embedded Systems Developer',
+                    'Drone Engineer / UAV Specialist',
+                    'PLC/SCADA Engineer',
+                    'R&D Engineer in Manufacturing'
+                ],
+                fees: [
+                    { component: 'Tuition Fee', amount: '₹1,50,000/yr' },
+                    { component: 'Lab & Equipment Fee', amount: '₹15,000/yr' },
+                    { component: 'Library & Digital Access', amount: '₹5,000/yr' },
+                    { component: 'Examination Fee', amount: '₹10,000/yr' },
+                    { component: 'Hostel (Optional)', amount: '₹60,000–80,000/yr' },
+                    { component: 'Total (Approx.)', amount: '₹1,80,000/yr' }
+                ],
+                labs: [
+                    { icon: '🤖', name: 'Robotics Workshop' },
+                    { icon: '⚙️', name: 'PLC & Automation Lab' },
+                    { icon: '🔧', name: 'Mechatronics Lab' },
+                    { icon: '🚁', name: 'Drone & UAV Lab' },
+                    { icon: '🖥️', name: 'Embedded Systems Lab' },
+                    { icon: '🏭', name: 'Industry 4.0 Simulation' }
+                ]
+            },
+            'btech-mech': {
+                title: 'B.Tech Mechanical Engineering',
+                image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=900&q=80',
+                duration: '4 Years (8 Semesters)',
+                degree: 'Bachelor of Technology',
+                feePerYear: '₹1,50,000',
+                description: 'The cornerstone of engineering education. This program covers thermodynamics, manufacturing processes, CAD/CAM, fluid mechanics, and materials engineering. Enhanced with modern electives in 3D printing, electric vehicle design, and sustainable manufacturing, graduates are equipped for both core and emerging industries.',
+                syllabus: [
+                    'Sem 1–2: Engineering Mathematics, Physics, Chemistry, Engineering Graphics, Workshop',
+                    'Sem 3–4: Thermodynamics, Fluid Mechanics, Strength of Materials, Manufacturing Processes',
+                    'Sem 5: Machine Design, Heat Transfer, CAD/CAM, Theory of Machines',
+                    'Sem 6: IC Engines, Industrial Engineering, Finite Element Analysis',
+                    'Sem 7: Automobile Engineering, Sustainable Manufacturing, Electives (3D Printing/EV)',
+                    'Sem 8: Industry Project, Internship'
+                ],
+                career: [
+                    'Design Engineer – ₹4–12 LPA',
+                    'Manufacturing Engineer',
+                    'Automotive Engineer – ₹5–15 LPA',
+                    'CAD/CAM Specialist',
+                    'Quality Assurance Engineer',
+                    'R&D Engineer'
+                ],
+                fees: [
+                    { component: 'Tuition Fee', amount: '₹1,20,000/yr' },
+                    { component: 'Lab & Workshop Fee', amount: '₹15,000/yr' },
+                    { component: 'Library & Digital Access', amount: '₹5,000/yr' },
+                    { component: 'Examination Fee', amount: '₹10,000/yr' },
+                    { component: 'Hostel (Optional)', amount: '₹60,000–80,000/yr' },
+                    { component: 'Total (Approx.)', amount: '₹1,50,000/yr' }
+                ],
+                labs: [
+                    { icon: '⚙️', name: 'Machine Shop / Workshop' },
+                    { icon: '🖥️', name: 'CAD/CAM Lab' },
+                    { icon: '🌡️', name: 'Thermal Engineering Lab' },
+                    { icon: '💧', name: 'Fluid Mechanics Lab' },
+                    { icon: '🔩', name: 'Materials Testing Lab' },
+                    { icon: '🖨️', name: '3D Printing Lab' }
+                ]
+            },
+            'btech-ee': {
+                title: 'B.Tech Electrical Engineering',
+                image: 'https://images.unsplash.com/photo-1509390144018-eeaf65052242?w=900&q=80',
+                duration: '4 Years (8 Semesters)',
+                degree: 'Bachelor of Technology',
+                feePerYear: '₹1,50,000',
+                description: 'Powerthe world — literally. This program covers power systems, electrical machines, control systems, power electronics, and renewable energy. Students gain hands-on experience with modern grid simulation, solar/wind energy systems, and electric drive technologies. Updated with electives in EV technology and smart grid management.',
+                syllabus: [
+                    'Sem 1–2: Mathematics, Physics, Basic Electrical Engineering, Circuit Theory',
+                    'Sem 3–4: Electrical Machines, Analog & Digital Electronics, Electromagnetic Theory',
+                    'Sem 5: Power Systems, Control Systems, Power Electronics',
+                    'Sem 6: Electric Drives, Instrumentation, Microprocessors, Signal Processing',
+                    'Sem 7: Renewable Energy Systems, Smart Grid, EV Technology, Electives',
+                    'Sem 8: Industry Project, Internship'
+                ],
+                career: [
+                    'Electrical Design Engineer – ₹4–12 LPA',
+                    'Power Systems Engineer',
+                    'Renewable Energy Specialist – ₹6–15 LPA',
+                    'Control Systems Engineer',
+                    'EV Powertrain Engineer',
+                    'Utility/Grid Engineer'
+                ],
+                fees: [
+                    { component: 'Tuition Fee', amount: '₹1,20,000/yr' },
+                    { component: 'Lab Fee', amount: '₹15,000/yr' },
+                    { component: 'Library & Digital Access', amount: '₹5,000/yr' },
+                    { component: 'Examination Fee', amount: '₹10,000/yr' },
+                    { component: 'Hostel (Optional)', amount: '₹60,000–80,000/yr' },
+                    { component: 'Total (Approx.)', amount: '₹1,50,000/yr' }
+                ],
+                labs: [
+                    { icon: '⚡', name: 'Power Systems Lab' },
+                    { icon: '🔌', name: 'Electrical Machines Lab' },
+                    { icon: '🔋', name: 'Power Electronics Lab' },
+                    { icon: '☀️', name: 'Renewable Energy Lab' },
+                    { icon: '📡', name: 'Control & Instrumentation' },
+                    { icon: '🚗', name: 'EV Technology Lab' }
+                ]
+            },
+            'mbbs': {
+                title: 'MBBS – Bachelor of Medicine & Bachelor of Surgery',
+                image: 'https://images.unsplash.com/photo-1551076805-e1869033e561?w=900&q=80',
+                duration: '5.5 Years (incl. 1 Year Internship)',
+                degree: 'MBBS',
+                feePerYear: '₹10,00,000–15,00,000*',
+                description: 'The gold standard of medical education. Our MBBS program provides comprehensive training in pre-clinical, para-clinical, and clinical subjects. Students rotate through departments of an affiliated 500+ bed multi-specialty hospital, gaining exposure to Surgery, Medicine, Pediatrics, OB/GYN, Orthopedics, ENT, Ophthalmology, and more. Modern simulation labs complement bedside teaching. *Fee subject to NMC/state regulatory guidelines.',
+                syllabus: [
+                    'Phase 1 (Pre-clinical, 1 Year): Anatomy, Physiology, Biochemistry, Early Clinical Exposure',
+                    'Phase 2 (Para-clinical, 1.5 Years): Pathology, Pharmacology, Microbiology, Forensic Medicine, Community Medicine',
+                    'Phase 3 Part I (Clinical, 1 Year): ENT, Ophthalmology, Community Medicine (Advanced)',
+                    'Phase 3 Part II (Clinical, 1 Year): Medicine, Surgery, OB/GYN, Pediatrics',
+                    'CRRI (Compulsory Rotating Residential Internship, 1 Year): Rotations across all departments',
+                    'AETCOM Module: Attitude, Ethics, and Communication (integrated across all phases)'
+                ],
+                career: [
+                    'General Physician / Medical Officer',
+                    'Post-Graduate Specialization (MD/MS/DNB)',
+                    'Super-Specialty (DM/MCh) after PG',
+                    'Hospital Administrator',
+                    'Public Health Specialist',
+                    'Medical Researcher / Academic Faculty'
+                ],
+                fees: [
+                    { component: 'Tuition Fee', amount: '₹8,00,000–12,00,000/yr*' },
+                    { component: 'Clinical Training Fee', amount: '₹1,00,000/yr' },
+                    { component: 'Library & Digital Access', amount: '₹20,000/yr' },
+                    { component: 'Examination Fee', amount: '₹30,000/yr' },
+                    { component: 'Hostel (Mandatory)', amount: '₹80,000–1,20,000/yr' },
+                    { component: 'Total (Approx.)', amount: '₹10–15L/yr*' }
+                ],
+                labs: [
+                    { icon: '🫀', name: 'Anatomy Dissection Hall' },
+                    { icon: '🔬', name: 'Pathology & Histology Lab' },
+                    { icon: '🧫', name: 'Microbiology Lab' },
+                    { icon: '💊', name: 'Pharmacology Lab' },
+                    { icon: '🩺', name: 'Clinical Skills Simulation' },
+                    { icon: '🧬', name: 'Biochemistry Lab' }
+                ]
+            },
+            'bsc-nursing': {
+                title: 'B.Sc Nursing',
+                image: 'https://images.unsplash.com/photo-1559757175-5700dde675bc?w=900&q=80',
+                duration: '4 Years (8 Semesters)',
+                degree: 'Bachelor of Science (Nursing)',
+                feePerYear: '₹1,20,000',
+                description: 'A comprehensive nursing program combining theoretical knowledge with extensive clinical practice. Students train in affiliated hospitals across departments including Medical-Surgical, Pediatrics, OB/GYN, Psychiatry, Community Health, and Critical Care. Graduates are eligible for registration with the State Nursing Council and pursue careers globally.',
+                syllabus: [
+                    'Year 1: Anatomy & Physiology, Nutrition & Biochemistry, Nursing Foundations, Psychology',
+                    'Year 2: Medical-Surgical Nursing, Pharmacology, Pathology & Genetics, Community Health Nursing I',
+                    'Year 3: Child Health Nursing, Mental Health Nursing, OB/GYN Nursing, Community Health II',
+                    'Year 4: Nursing Research, Management, Advanced Medical-Surgical Nursing, Clinical Practicum'
+                ],
+                career: [
+                    'Staff Nurse – ₹3–6 LPA',
+                    'ICU/Critical Care Nurse',
+                    'Public Health Nurse',
+                    'Nursing Officer (Government) – ₹4–8 LPA',
+                    'International Nursing (UK/USA/Gulf)',
+                    'Nursing Educator & Administrator'
+                ],
+                fees: [
+                    { component: 'Tuition Fee', amount: '₹90,000/yr' },
+                    { component: 'Clinical Training Fee', amount: '₹15,000/yr' },
+                    { component: 'Library & Digital Access', amount: '₹5,000/yr' },
+                    { component: 'Examination Fee', amount: '₹10,000/yr' },
+                    { component: 'Hostel (Mandatory)', amount: '₹50,000–70,000/yr' },
+                    { component: 'Total (Approx.)', amount: '₹1,20,000/yr' }
+                ],
+                labs: [
+                    { icon: '🏥', name: 'Nursing Skills Lab' },
+                    { icon: '👶', name: 'Pediatric Nursing Lab' },
+                    { icon: '🤰', name: 'OB/GYN Simulation Lab' },
+                    { icon: '💉', name: 'IV & Catheter Training' },
+                    { icon: '📋', name: 'Community Health Lab' },
+                    { icon: '🩺', name: 'Clinical Assessment Lab' }
+                ]
+            },
+            'bpt': {
+                title: 'BPT – Bachelor of Physiotherapy',
+                image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900&q=80',
+                duration: '4.5 Years (incl. 6-month Internship)',
+                degree: 'Bachelor of Physiotherapy',
+                feePerYear: '₹1,20,000',
+                description: 'Train to become a rehabilitation expert. This program covers musculoskeletal, neurological, cardiovascular, and sports physiotherapy. Students gain hands-on clinical skills through rotations in orthopedic, neuro, and sports rehab departments of affiliated hospitals, graduating as licensed physiotherapists.',
+                syllabus: [
+                    'Year 1: Anatomy, Physiology, Biochemistry, Biomechanics, Electrotherapy Foundation',
+                    'Year 2: Exercise Therapy, Pathology, Pharmacology, Orthopedic Physiotherapy',
+                    'Year 3: Neurological Physiotherapy, Cardiopulmonary Rehab, Sports Physiotherapy',
+                    'Year 4: Community Physiotherapy, Research Methodology, Advanced Clinical Practicum',
+                    'Internship (6 months): Rotations across departments'
+                ],
+                career: [
+                    'Clinical Physiotherapist – ₹3–8 LPA',
+                    'Sports Physiotherapist – ₹4–12 LPA',
+                    'Neuro-Rehabilitation Specialist',
+                    'Independent Clinic Owner',
+                    'Corporate Wellness Consultant',
+                    'Research & Academic Positions'
+                ],
+                fees: [
+                    { component: 'Tuition Fee', amount: '₹90,000/yr' },
+                    { component: 'Clinical Training Fee', amount: '₹15,000/yr' },
+                    { component: 'Library & Digital Access', amount: '₹5,000/yr' },
+                    { component: 'Examination Fee', amount: '₹10,000/yr' },
+                    { component: 'Hostel (Optional)', amount: '₹50,000–70,000/yr' },
+                    { component: 'Total (Approx.)', amount: '₹1,20,000/yr' }
+                ],
+                labs: [
+                    { icon: '🏃', name: 'Exercise Therapy Lab' },
+                    { icon: '⚡', name: 'Electrotherapy Lab' },
+                    { icon: '🧠', name: 'Neuro-Rehab Lab' },
+                    { icon: '🦴', name: 'Orthopedic Rehab Lab' },
+                    { icon: '🏅', name: 'Sports Physiotherapy Unit' },
+                    { icon: '💪', name: 'Functional Training Lab' }
+                ]
+            },
+            'dmlt': {
+                title: 'DMLT – Diploma in Medical Lab Technology',
+                image: 'https://images.unsplash.com/photo-1579165466741-7f35e4755660?w=900&q=80',
+                duration: '2 Years (4 Semesters)',
+                degree: 'Diploma',
+                feePerYear: '₹80,000',
+                description: 'A focused diploma program producing skilled laboratory technicians. Students master clinical biochemistry, hematology, microbiology, histopathology, and blood bank operations. Graduates find immediate employment in hospitals, diagnostic labs, and blood banks across India.',
+                syllabus: [
+                    'Sem 1: Human Anatomy & Physiology, Basic Biochemistry, Lab Orientation, Computer Basics',
+                    'Sem 2: Clinical Biochemistry, Hematology, Blood Banking & Immunology',
+                    'Sem 3: Clinical Microbiology, Histopathology & Cytology, Clinical Pathology',
+                    'Sem 4: Advanced Diagnostics, Lab Management, Clinical Internship Training'
+                ],
+                career: [
+                    'Medical Lab Technician – ₹2–4 LPA',
+                    'Pathology Lab Technician',
+                    'Blood Bank Technician',
+                    'Hospital Laboratory In-charge',
+                    'Diagnostic Center Technician',
+                    'Research Lab Assistant'
+                ],
+                fees: [
+                    { component: 'Tuition Fee', amount: '₹60,000/yr' },
+                    { component: 'Lab Fee', amount: '₹10,000/yr' },
+                    { component: 'Library & Digital Access', amount: '₹3,000/yr' },
+                    { component: 'Examination Fee', amount: '₹7,000/yr' },
+                    { component: 'Hostel (Optional)', amount: '₹40,000–60,000/yr' },
+                    { component: 'Total (Approx.)', amount: '₹80,000/yr' }
+                ],
+                labs: [
+                    { icon: '🔬', name: 'Clinical Biochemistry Lab' },
+                    { icon: '🩸', name: 'Hematology Lab' },
+                    { icon: '🧫', name: 'Microbiology Lab' },
+                    { icon: '🩸', name: 'Blood Bank Lab' },
+                    { icon: '🔍', name: 'Histopathology Lab' },
+                    { icon: '🧪', name: 'Clinical Pathology Lab' }
+                ]
+            },
+            'bsc-biotech': {
+                title: 'B.Sc Biotechnology',
+                image: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900&q=80',
+                duration: '3 Years (6 Semesters)',
+                degree: 'Bachelor of Science',
+                feePerYear: '₹90,000',
+                description: 'Explore the frontier of biological sciences. This research-driven program covers molecular biology, genetic engineering, bioinformatics, immunology, and industrial biotechnology. Students engage in hands-on lab work from semester one and have opportunities to publish research in indexed journals.',
+                syllabus: [
+                    'Sem 1–2: Cell Biology, Organic Chemistry, Biochemistry, Microbiology Fundamentals',
+                    'Sem 3–4: Molecular Biology, Genetics, Immunology, Biostatistics, Bioinformatics',
+                    'Sem 5: Genetic Engineering, Industrial Biotechnology, Environmental Biotechnology',
+                    'Sem 6: Plant & Animal Biotechnology, Genomics & Proteomics, Dissertation Project'
+                ],
+                career: [
+                    'Biotechnologist – ₹3–8 LPA',
+                    'Research Associate in Pharma R&D',
+                    'Quality Control Analyst',
+                    'Bioinformatics Analyst',
+                    'M.Sc / Ph.D. in Biotechnology',
+                    'Regulatory Affairs Specialist'
+                ],
+                fees: [
+                    { component: 'Tuition Fee', amount: '₹65,000/yr' },
+                    { component: 'Lab Fee', amount: '₹12,000/yr' },
+                    { component: 'Library & Digital Access', amount: '₹5,000/yr' },
+                    { component: 'Examination Fee', amount: '₹8,000/yr' },
+                    { component: 'Hostel (Optional)', amount: '₹40,000–60,000/yr' },
+                    { component: 'Total (Approx.)', amount: '₹90,000/yr' }
+                ],
+                labs: [
+                    { icon: '🧬', name: 'Molecular Biology Lab' },
+                    { icon: '🧫', name: 'Microbiology Lab' },
+                    { icon: '🔬', name: 'Cell Culture Lab' },
+                    { icon: '💻', name: 'Bioinformatics Lab' },
+                    { icon: '🌱', name: 'Plant Tissue Culture Lab' },
+                    { icon: '🏭', name: 'Fermentation Technology Lab' }
+                ]
+            },
+            'bsc-micro': {
+                title: 'B.Sc Microbiology',
+                image: 'https://images.unsplash.com/photo-1576086213369-97a306d36557?w=900&q=80',
+                duration: '3 Years (6 Semesters)',
+                degree: 'Bachelor of Science',
+                feePerYear: '₹85,000',
+                description: 'Dive into the invisible world that shapes human health. This lab-intensive program covers bacteriology, virology, mycology, parasitology, food microbiology, and pharmaceutical microbiology. Students gain expertise in microbial diagnostics, fermentation technology, and antimicrobial resistance — skills in high demand post-pandemic.',
+                syllabus: [
+                    'Sem 1–2: General Microbiology, Biochemistry, Cell Biology, Chemistry',
+                    'Sem 3–4: Bacteriology, Virology, Mycology & Parasitology, Immunology',
+                    'Sem 5: Industrial Microbiology, Food Microbiology, Environmental Microbiology',
+                    'Sem 6: Pharmaceutical Microbiology, Clinical Microbiology, Research Project'
+                ],
+                career: [
+                    'Microbiologist – ₹3–7 LPA',
+                    'Quality Control Microbiologist (Pharma)',
+                    'Food Safety Microbiologist',
+                    'Clinical Microbiologist',
+                    'M.Sc / Ph.D. in Microbiology',
+                    'Research Associate'
+                ],
+                fees: [
+                    { component: 'Tuition Fee', amount: '₹60,000/yr' },
+                    { component: 'Lab Fee', amount: '₹12,000/yr' },
+                    { component: 'Library & Digital Access', amount: '₹5,000/yr' },
+                    { component: 'Examination Fee', amount: '₹8,000/yr' },
+                    { component: 'Hostel (Optional)', amount: '₹40,000–60,000/yr' },
+                    { component: 'Total (Approx.)', amount: '₹85,000/yr' }
+                ],
+                labs: [
+                    { icon: '🦠', name: 'Bacteriology Lab' },
+                    { icon: '🧫', name: 'Virology Lab' },
+                    { icon: '🍄', name: 'Mycology Lab' },
+                    { icon: '🔬', name: 'Clinical Microbiology Lab' },
+                    { icon: '🍞', name: 'Food Microbiology Lab' },
+                    { icon: '🏭', name: 'Industrial Microbiology Lab' }
+                ]
+            }
+        };
+
+        // ═══════════════════════════════════
+        //  MODAL FUNCTIONS
+        // ═══════════════════════════════════
+        function openCourseModal(courseId) {
+            const data = courseData[courseId];
+            if (!data) return;
+
+            document.getElementById('modalImage').src = data.image;
+            document.getElementById('modalImage').alt = data.title;
+            document.getElementById('modalTitle').textContent = data.title;
+            document.getElementById('modalDesc').textContent = data.description;
+
+            // Badges
+            const badgesHTML = `
+                <span class="modal-badge duration">⏱ ${data.duration}</span>
+                <span class="modal-badge degree">🎓 ${data.degree}</span>
+                <span class="modal-badge fee">💰 ${data.feePerYear}/yr</span>
+            `;
+            document.getElementById('modalBadges').innerHTML = badgesHTML;
+
+            // Syllabus
+            const syllabusHTML = data.syllabus.map(s => `<li>${s}</li>`).join('');
+            document.getElementById('modalSyllabus').innerHTML = syllabusHTML;
+
+            // Career
+            const careerHTML = data.career.map(c => `<li>${c}</li>`).join('');
+            document.getElementById('modalCareer').innerHTML = careerHTML;
+
+            // Fees
+            const feesHTML = data.fees.map(f =>
+                `<tr><td>${f.component}</td><td style="font-weight:600;color:var(--gold);">${f.amount}</td></tr>`
+            ).join('');
+            document.getElementById('modalFees').querySelector('tbody').innerHTML = feesHTML;
+
+            // Labs
+            const labsHTML = data.labs.map(l =>
+                `<div class="modal-lab-item"><div class="lab-icon">${l.icon}</div><span>${l.name}</span></div>`
+            ).join('');
+            document.getElementById('modalLabs').innerHTML = labsHTML;
+
+            document.getElementById('courseModal').classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            document.getElementById('courseModal').classList.remove('open');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('modalClose').addEventListener('click', closeModal);
+        document.getElementById('courseModal').addEventListener('click', (e) => {
+            if (e.target === document.getElementById('courseModal')) closeModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeModal();
+        });
+
+        // ═══════════════════════════════════
+        //  PRELOADER
+        // ═══════════════════════════════════
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('preloader').classList.add('done');
+            }, 1400);
+        });
+
+        // ═══════════════════════════════════
+        //  NAVBAR SCROLL
+        // ═══════════════════════════════════
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        // ═══════════════════════════════════
+        //  MOBILE MENU
+        // ═══════════════════════════════════
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileClose = document.getElementById('mobileClose');
+
+        hamburger.addEventListener('click', () => mobileMenu.classList.add('open'));
+        mobileClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+        function closeMobile() { mobileMenu.classList.remove('open'); }
+
+        // ═══════════════════════════════════
+        //  HERO PARTICLES
+        // ═══════════════════════════════════
+        const particlesContainer = document.getElementById('heroParticles');
+        for (let i = 0; i < 30; i++) {
+            const p = document.createElement('div');
+            p.classList.add('particle');
+            p.style.left = Math.random() * 100 + '%';
+            p.style.top = Math.random() * 100 + '%';
+            p.style.animationDelay = Math.random() * 4 + 's';
+            p.style.animationDuration = (3 + Math.random() * 3) + 's';
+            p.style.width = (2 + Math.random() * 4) + 'px';
+            p.style.height = p.style.width;
+            particlesContainer.appendChild(p);
+        }
+
+        // ═══════════════════════════════════
+        //  STAT COUNTERS
+        // ═══════════════════════════════════
+        const statNumbers = document.querySelectorAll('.stat-number[data-count]');
+        let statsCounted = false;
+
+        function animateCounters() {
+            statNumbers.forEach(el => {
+                const target = parseInt(el.dataset.count);
+                const duration = 2000;
+                const step = target / (duration / 16);
+                let current = 0;
+                const timer = setInterval(() => {
+                    current += step;
+                    if (current >= target) {
+                        clearInterval(timer);
+                        current = target;
+                    }
+                    el.textContent = Math.floor(current) + '+';
+                }, 16);
+            });
+        }
+
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !statsCounted) {
+                    statsCounted = true;
+                    animateCounters();
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('.hero-stats').forEach(s => statsObserver.observe(s));
+
+        // ═══════════════════════════════════
+        //  PROGRAM TABS
+        // ═══════════════════════════════════
+        const tabs = document.querySelectorAll('.program-tab');
+        const panels = document.querySelectorAll('.program-panel');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                panels.forEach(p => p.classList.remove('active'));
+                tab.classList.add('active');
+                document.getElementById(tab.dataset.tab).classList.add('active');
+            });
+        });
+
+        // ═══════════════════════════════════
+        //  SCROLL REVEAL
+        // ═══════════════════════════════════
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // ═══════════════════════════════════
+        //  BROCHURE DOWNLOAD
+        // ═══════════════════════════════════
+        document.getElementById('brochureBtn').addEventListener('click', (e) => {
+            e.preventDefault();
+            alert('Brochure download will be available soon. Please contact admissions@nit.edu.in');
+        });
+
+        // ═══════════════════════════════════
+        //  SMOOTH SCROLL FOR ANCHOR LINKS
+        // ═══════════════════════════════════
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
